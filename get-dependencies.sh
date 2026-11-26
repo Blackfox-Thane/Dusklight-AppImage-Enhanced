@@ -21,4 +21,7 @@ get-debloated-pkgs --add-common --prefer-nano
 # Comment this out if you need an AUR package
 make-aur-package dusklight
 
+mkdir ./AppDir/bin
+cd ./AppDir/bin
+mv ./AppDir/share/dusklight/res ./AppDir/bin
 
