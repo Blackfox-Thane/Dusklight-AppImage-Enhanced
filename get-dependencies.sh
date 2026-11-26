@@ -10,9 +10,12 @@ pacman -Syu --noconfirm \
   clang \
   cmake \
   freetype2 \
+  libpulse \
+  libxrandr \
   ninja \
   python \
-  python-markupsafe
+  python-markupsafe \
+  vulkan-headers
 
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
