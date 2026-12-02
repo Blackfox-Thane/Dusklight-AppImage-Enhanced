@@ -15,6 +15,7 @@ pacman -Syu --noconfirm \
   ninja \
   python \
   python-markupsafe \
+  rustc \
   vulkan-headers
 
 echo "Installing debloated packages..."
